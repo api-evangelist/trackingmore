@@ -64,48 +64,160 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TrackingMore is a multi-carrier shipment tracking platform offering a unified REST API that integrates with 1,300+ global carriers including USPS, UPS, FedEx, DHL, and regional logistics providers. The API enables real-time parcel tracking, automated carrier detection, webhook notifications, delivery analytics, and branded tracking page customization for D2C merchants, ecommerce platforms, and enterprise logistics operations.
+TrackingMore is a multi-carrier shipment tracking platform offering a unified REST API that integrates with 1,300+ global carriers including USPS, UPS, FedEx, DHL, and regional logistics providers. The platform provides real-time tracking updates, automated carrier detection, webhook notifications using HMAC-SHA256 signatures, and delivery analytics. SDKs are available for Python, Node.js, PHP, Go, Ruby, Java, and .NET. TrackingMore serves D2C merchants, ecommerce platforms, and enterprise logistics operations with 99.99% API uptime SLA and 24/7 technical support.
 
-**API Base URL:** `https://api.trackingmore.com/v4`
+**Areas:** Logistics · Shipping · Tracking · Parcel · Webhook · E-Commerce
 
-**Authentication:** API key via `Tracking-Api-Key` request header (up to 4 keys per account)
+## TrackingMore on APIs.io
 
-## Key Resources
+Everything profiled for TrackingMore is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trackingmore/](https://apis.io/providers/trackingmore/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [TrackingMore Air Waybills API](https://apis.io/apis/trackingmore/trackingmore-air-waybills-api/) — Track air cargo using Master Air Waybill (MAWB) numbers
+- [TrackingMore Couriers API](https://apis.io/apis/trackingmore/trackingmore-couriers-api/) — List available couriers and detect carrier from tracking number
+- [TrackingMore Trackings API](https://apis.io/apis/trackingmore/trackingmore-trackings-api/) — Create, retrieve, update, and delete shipment trackings
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trackingmore Agentic Access](https://apis.io/agentic-access/trackingmore/trackingmore-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [AirWaybill](https://apis.io/schemas/trackingmore/air-waybill/)
+- [Courier](https://apis.io/schemas/trackingmore/courier/)
+- [Tracking](https://apis.io/schemas/trackingmore/tracking/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trackingmore Context](https://apis.io/jsonld/trackingmore/trackingmore-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Trackingmore Vocabulary](https://apis.io/vocabularies/trackingmore/trackingmore-vocabulary/)
+
+#### Examples (5)
+
+Example requests and responses.
+
+- [Create Tracking Request](https://apis.io/examples/trackingmore/create-tracking-request/)
+- [Create Tracking Response](https://apis.io/examples/trackingmore/create-tracking-response/)
+- [Detect Courier Request](https://apis.io/examples/trackingmore/detect-courier-request/)
+- [Detect Courier Response](https://apis.io/examples/trackingmore/detect-courier-response/)
+- [Tracking In Transit](https://apis.io/examples/trackingmore/tracking-in-transit/)
+
+#### Collections (3)
+
+Postman and Open Collection request collections.
+
+- [TrackingMore Air Waybills API](https://apis.io/collections/trackingmore/open-trackingmore-air-waybills-api/)
+- [TrackingMore Air Waybills Couriers API](https://apis.io/collections/trackingmore/open-trackingmore-couriers-api/)
+- [TrackingMore Air Waybills Trackings API](https://apis.io/collections/trackingmore/open-trackingmore-trackings-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TrackingMore — jsonschema rules](https://apis.io/rules/trackingmore/trackingmore-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trackingmore Authentication](https://apis.io/security/trackingmore/trackingmore-authentication/)
+- [Trackingmore Domain Security](https://apis.io/security/trackingmore/trackingmore-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trackingmore Plans](https://apis.io/plans/trackingmore/trackingmore-plans/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Trackingmore Rate Limits](https://apis.io/rate-limits/trackingmore/trackingmore-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Trackingmore Finops](https://apis.io/finops/trackingmore/trackingmore-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.trackingmore.com/)
-- [API Documentation](https://www.trackingmore.com/docs/trackingmore/)
-- [Quick Start Guide](https://www.trackingmore.com/docs/trackingmore/d5ac362fc3cda-api-quick-start-guide)
-- [Authentication](https://www.trackingmore.com/docs/trackingmore/zte58cee4mz0v-api-authentication)
-- [Rate Limits](https://www.trackingmore.com/docs/trackingmore/ft5s8mr1pyymy-rate-limit)
+- [Documentation](https://www.trackingmore.com/docs/trackingmore/)
+- [Getting started](https://www.trackingmore.com/docs/trackingmore/d5ac362fc3cda-api-quick-start-guide)
 - [Pricing](https://www.trackingmore.com/pricing)
-- [Webhooks](https://www.trackingmore.com/webhook.html)
-- [GitHub SDKs](https://github.com/trackingmore-api)
 - [Support](https://support.trackingmore.com/)
+- [Blog](https://www.trackingmore.com/blog/)
+- [GitHub](https://github.com/trackingmore-api)
 
-## SDKs
+## API Evangelist rating
 
-- [Python](https://github.com/TrackingMore-API/trackingmore-sdk-python)
-- [Node.js](https://github.com/TrackingMore-API/trackingmore-sdk-nodejs)
-- [PHP](https://github.com/TrackingMore-API/trackingmore-sdk-php)
-- [Go](https://github.com/TrackingMore-API/trackingmore-sdk-go)
-- [Ruby](https://github.com/TrackingMore-API/trackingmore-sdk-ruby)
-- [Java](https://github.com/TrackingMore-API/trackingmore-sdk-java)
-- [.NET](https://github.com/TrackingMore-API/trackingmore-sdk-net)
+**Kin Score 38.1** — thin · rubric 0.24.0 · scored 2026-10-17
 
-## Pricing Summary
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 59.4 |
+| Contract governance | 9.8 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 18.4 |
 
-| Plan | Monthly Cost | Shipments | API Access |
-|------|-------------|-----------|------------|
-| Free | $0 | 50/mo | No |
-| Basic | $11 | 200/mo | No |
-| Pro | $74 | 2,000/mo | Yes + Webhooks |
-| Enterprise | Custom | Custom | Yes + Custom limits |
+**Agent readiness 28.7** — agent-ready
 
-Overage rate: $0.04 per credit on Basic and Pro plans. Annual billing saves up to 20%.
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
 
-## Rate Limits
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
-- Create tracking: 3 req/s
-- Most other endpoints: 10 req/s
-- HTTP 429 on limit exceeded; wait 120 seconds before retry
-- Enterprise: negotiable custom limits
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trackingmore/](https://apis.io/providers/trackingmore/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TrackingMore: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trackingmore/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
