@@ -86,15 +86,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Trackingmore Agentic Access](https://apis.io/agentic-access/trackingmore/trackingmore-agentic-access/)
+- [TrackingMore Agentic Access](https://apis.io/agentic-access/trackingmore/trackingmore-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
 - [AirWaybill](https://apis.io/schemas/trackingmore/air-waybill/)
 - [Courier](https://apis.io/schemas/trackingmore/courier/)
 - [Tracking](https://apis.io/schemas/trackingmore/tracking/)
+- [AirWaybillRequest](https://apis.io/schemas/trackingmore/trackingmore-air-waybill-request/)
+- [AirWaybillResponse](https://apis.io/schemas/trackingmore/trackingmore-air-waybill-response/)
+- [ApiResponse](https://apis.io/schemas/trackingmore/trackingmore-api-response/)
+- [BatchTrackingResponse](https://apis.io/schemas/trackingmore/trackingmore-batch-tracking-response/)
+- [CourierListResponse](https://apis.io/schemas/trackingmore/trackingmore-courier-list-response/)
+- [CreateTrackingRequest](https://apis.io/schemas/trackingmore/trackingmore-create-tracking-request/)
+- [DetectCourierRequest](https://apis.io/schemas/trackingmore/trackingmore-detect-courier-request/)
+- [DetectCourierResponse](https://apis.io/schemas/trackingmore/trackingmore-detect-courier-response/)
+- [TrackingListResponse](https://apis.io/schemas/trackingmore/trackingmore-tracking-list-response/)
+- [TrackingResponse](https://apis.io/schemas/trackingmore/trackingmore-tracking-response/)
+- [UpdateTrackingRequest](https://apis.io/schemas/trackingmore/trackingmore-update-tracking-request/)
 
 #### JSON-LD (1)
 
@@ -126,36 +137,38 @@ Postman and Open Collection request collections.
 - [TrackingMore Air Waybills Couriers API](https://apis.io/collections/trackingmore/open-trackingmore-couriers-api/)
 - [TrackingMore Air Waybills Trackings API](https://apis.io/collections/trackingmore/open-trackingmore-trackings-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [TrackingMore — jsonschema rules](https://apis.io/rules/trackingmore/trackingmore-jsonschema-spectral-rules/)
+- [TrackingMore API Rules](https://apis.io/rules/trackingmore/trackingmore-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Trackingmore Authentication](https://apis.io/security/trackingmore/trackingmore-authentication/)
-- [Trackingmore Domain Security](https://apis.io/security/trackingmore/trackingmore-domain-security/)
+- [TrackingMore Authentication](https://apis.io/security/trackingmore/trackingmore-authentication/)
+- [TrackingMore Domain Security](https://apis.io/security/trackingmore/trackingmore-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Trackingmore Plans](https://apis.io/plans/trackingmore/trackingmore-plans/)
+- [TrackingMore Plans](https://apis.io/plans/trackingmore/trackingmore-plans/)
+- [TrackingMore Plans Pricing](https://apis.io/plans/trackingmore/trackingmore-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Trackingmore Rate Limits](https://apis.io/rate-limits/trackingmore/trackingmore-rate-limits/)
+- [TrackingMore Rate Limits](https://apis.io/rate-limits/trackingmore/trackingmore-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Trackingmore Finops](https://apis.io/finops/trackingmore/trackingmore-finops/)
+- [TrackingMore Finops](https://apis.io/finops/trackingmore/trackingmore-finops/)
 
 ## Where to find this API
 
@@ -171,18 +184,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 59.4 |
+| Contract quality | 62.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 28.7** — agent-ready
+**Agent readiness 32.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -192,10 +205,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -205,8 +218,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trackingmore/](https://apis.io/providers/trackingmore/).
 
